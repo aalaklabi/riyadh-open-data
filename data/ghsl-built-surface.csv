@@ -1,0 +1,16 @@
+source_id,epoch,sector,geo_scope,value_type,measure,built_surface_km2
+GHS2015R6_C23|GHS2015R7_C23,2015,total,fixed Riyadh research mask,Estimated,GHSL building footprint,304.548143
+GHS2015R6_C23|GHS2015R7_C23,2015,NE,fixed Riyadh research mask,Estimated,GHSL building footprint,27.708137
+GHS2015R6_C23|GHS2015R7_C23,2015,NW,fixed Riyadh research mask,Estimated,GHSL building footprint,64.205281
+GHS2015R6_C23|GHS2015R7_C23,2015,SE,fixed Riyadh research mask,Estimated,GHSL building footprint,91.401866
+GHS2015R6_C23|GHS2015R7_C23,2015,SW,fixed Riyadh research mask,Estimated,GHSL building footprint,121.232859
+GHS2020R6_C23|GHS2020R7_C23,2020,total,fixed Riyadh research mask,Estimated,GHSL building footprint,419.541982
+GHS2020R6_C23|GHS2020R7_C23,2020,NE,fixed Riyadh research mask,Estimated,GHSL building footprint,44.303787
+GHS2020R6_C23|GHS2020R7_C23,2020,NW,fixed Riyadh research mask,Estimated,GHSL building footprint,98.470474
+GHS2020R6_C23|GHS2020R7_C23,2020,SE,fixed Riyadh research mask,Estimated,GHSL building footprint,123.102547
+GHS2020R6_C23|GHS2020R7_C23,2020,SW,fixed Riyadh research mask,Estimated,GHSL building footprint,153.665174
+GHS2025R6_C23|GHS2025R7_C23,2025,total,fixed Riyadh research mask,Projected,GHSL building footprint,434.498063
+GHS2025R6_C23|GHS2025R7_C23,2025,NE,fixed Riyadh research mask,Projected,GHSL building footprint,46.548866
+GHS2025R6_C23|GHS2025R7_C23,2025,NW,fixed Riyadh research mask,Projected,GHSL building footprint,101.728456
+GHS2025R6_C23|GHS2025R7_C23,2025,SE,fixed Riyadh research mask,Projected,GHSL building footprint,128.898
+GHS2025R6_C23|GHS2025R7_C23,2025,SW,fixed Riyadh research mask,Projected,GHSL building footprint,157.322741

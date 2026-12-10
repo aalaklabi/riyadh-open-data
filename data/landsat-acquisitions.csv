@@ -1,0 +1,11 @@
+year,scene_id,acquired_at_utc,sensor,geo_scope,composite_valid_fraction,source_id,composite_url
+2016,LC08_L2SP_166043_20161109_02_T1,2016-11-09T07:23:58.831691Z,landsat-8,fixed Riyadh study frame,0.99119954,L112016,https://aalaklabi.com/riyadh/data/landsat/riyadh_2016_true_color.webp
+2016,LC08_L2SP_165043_20161102_02_T1,2016-11-02T07:17:49.152931Z,landsat-8,fixed Riyadh study frame,0.99119954,L112016,https://aalaklabi.com/riyadh/data/landsat/riyadh_2016_true_color.webp
+2020,LC08_L2SP_166043_20201120_02_T1,2020-11-20T07:23:57.884239Z,landsat-8,fixed Riyadh study frame,0.96206744,L112020,https://aalaklabi.com/riyadh/data/landsat/riyadh_2020_true_color.webp
+2020,LC08_L2SP_165043_20201129_02_T1,2020-11-29T07:17:49.061507Z,landsat-8,fixed Riyadh study frame,0.96206744,L112020,https://aalaklabi.com/riyadh/data/landsat/riyadh_2020_true_color.webp
+2023,LC08_L2SP_166043_20231129_02_T1,2023-11-29T07:23:52.511251Z,landsat-8,fixed Riyadh study frame,0.94187425,L112023,https://aalaklabi.com/riyadh/data/landsat/riyadh_2023_true_color.webp
+2023,LC09_L2SP_165043_20231130_02_T1,2023-11-30T07:17:46.774392Z,landsat-9,fixed Riyadh study frame,0.94187425,L112023,https://aalaklabi.com/riyadh/data/landsat/riyadh_2023_true_color.webp
+2023,LC08_L2SP_166043_20231215_02_T1,2023-12-15T07:23:50.568594Z,landsat-8,fixed Riyadh study frame,0.94187425,L112023,https://aalaklabi.com/riyadh/data/landsat/riyadh_2023_true_color.webp
+2023,LC09_L2SP_165043_20231216_02_T1,2023-12-16T07:17:47.539935Z,landsat-9,fixed Riyadh study frame,0.94187425,L112023,https://aalaklabi.com/riyadh/data/landsat/riyadh_2023_true_color.webp
+2026,LC08_L2SP_166043_20261105_02_T1,2026-11-05T07:23:48.547024Z,landsat-8,fixed Riyadh study frame,0.9910549,L112026,https://aalaklabi.com/riyadh/data/landsat/riyadh_2026_true_color.webp
+2026,LC09_L2SP_165043_20261106_02_T1,2026-11-06T07:17:36.078717Z,landsat-9,fixed Riyadh study frame,0.9910549,L112026,https://aalaklabi.com/riyadh/data/landsat/riyadh_2026_true_color.webp
