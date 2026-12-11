@@ -52,10 +52,24 @@ def build(folder):
     if len({(r["epoch"], r["sector"]) for r in ghsl}) != len(ghsl):
         raise ValueError("Duplicate GHSL epoch and sector")
     imagery = []
+    composites = []
     for row in landsat["records"]:
         if not 0 <= row["valid_fraction"] <= 1 or row["source_id"] not in sources:
             raise ValueError(f"Invalid Landsat scope {row['year']}")
-        for scene in row["acquisitions"]:
+        acquisitions = row["acquisitions"]
+        dates = sorted(scene["acquired_at"] for scene in acquisitions)
+        width, height = row["dimensions"]
+        composites.append(dict(
+            study_year=row["year"], geographic_scope=row["geographic_scope"],
+            imagery_class="Processed true-colour composite", source_observation_class="Actual",
+            width_px=width, height_px=height, source_grid_crs=landsat["crs"],
+            source_grid_resolution_m=landsat["resolution_m"],
+            composite_valid_fraction=row["valid_fraction"], collection_start_utc=dates[0],
+            collection_end_utc=dates[-1], scene_count=len(acquisitions),
+            source_id=row["source_id"], url=BASE + row["asset"],
+            sha256=row["sha256"], file=row["asset"],
+        ))
+        for scene in acquisitions:
             imagery.append(dict(
                 year=row["year"], scene_id=scene["scene_id"],
                 acquired_at_utc=scene["acquired_at"], sensor=scene["sensor"],
@@ -69,7 +83,7 @@ def build(folder):
         if source_id.startswith("GHS"):
             decision = "Derived GHSL footprint release, CC BY 4.0 with JRC attribution"
         elif source_id in {r["source_id"] for r in imagery}:
-            decision = "Landsat scene metadata released, public-domain USGS source with credit"
+            decision = "Landsat scene metadata and processed WebP released; public-domain USGS source with credit"
         else:
             decision = "Citation and retrieval only. Source-level republication not established here."
         registers.append(dict(source_id=source_id, title=item["dataset_name"], publisher=item["publisher"],
@@ -85,6 +99,7 @@ def build(folder):
     return {
         "ghsl-built-surface.csv": csv_content(ghsl_fields, ghsl),
         "landsat-acquisitions.csv": csv_content(tuple(imagery[0]), imagery),
+        "landsat-composites.csv": csv_content(tuple(composites[0]), composites),
         "source-register.csv": csv_content(tuple(registers[0]), registers),
         "release-inventory.csv": csv_content(tuple(tables[0]), tables),
     }

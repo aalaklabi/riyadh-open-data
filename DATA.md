@@ -29,6 +29,20 @@ The study clips the relevant GHSL tiles to one fixed study mask and sums buildin
 
 The published comparison uses masked, co-registered 30 m true-colour composites in EPSG:32638. Supplementary dates can fill gaps. Sensor or seasonal differences and mask coverage affect comparability. The release contains scene identifiers and descriptive metadata. Credit **USGS Landsat** and the **Microsoft Planetary Computer** catalogue used for access. [USGS Landsat Collection 2](https://www.usgs.gov/landsat-missions/landsat-collection-2) · [Catalogue](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2)
 
+## Landsat true-colour composites
+
+| Field | Meaning |
+| --- | --- |
+| study_year, geographic_scope | The comparison year and the fixed Riyadh display footprint |
+| imagery_class, source_observation_class | Processed true-colour composite made from observed scenes |
+| width_px, height_px | Dimensions of the rendered WebP, in pixels |
+| source_grid_crs, source_grid_resolution_m | CRS and resolution of the working raster; the WebP does not contain the working raster’s georeferencing |
+| composite_valid_fraction | Fraction of valid pixels, from 0 to 1 |
+| collection_start_utc, collection_end_utc, scene_count | Observed acquisition bounds and scene count per composite |
+| source_id, url, sha256, file | Research citation key, exact published image, digest and ZIP path |
+
+The four WebPs are display products. For band values, cell areas or a GIS-ready raster, retrieve and process the referenced original scenes. The working frame is constant, and difference in colour can reflect the acquisition and processing conditions. Source imagery is in the US public domain. Credit **USGS Landsat**, the **Microsoft Planetary Computer** catalogue, and **Abdulrahman Alaklabi’s Riyadh study** for processing and presentation. [USGS Level-2 source and attribution](https://www.usgs.gov/landsat-missions/landsat-collection-2-level-2-science-products)
+
 ## Inventory and data quality
 
 The full dashboard inventory preserves each table’s grain, row count, keys, field names, and source joins. The source register includes the original publisher, geographic scope, published date and available coverage interval. A blank date is unknown. The published project distinguishes reported/actual, estimated, projected, derived, missing, partial and conflicting values. No values have been interpolated or reconstructed for this release. A zero in an upstream series remains distinct from missing coverage.
