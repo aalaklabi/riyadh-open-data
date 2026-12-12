@@ -1,12 +1,22 @@
 # Riyadh Open Data
 
-**Riyadh · A Decade of Transformation · 2016–2026**
+Trace Riyadh’s urban growth with downloadable satellite imagery and building-footprint data.
 
-The research data companion to the interactive study of population, urban growth, transport, property, payments, and projects across Riyadh. It brings together the reusable satellite composites, building-surface estimates, and source citations behind the study.
+![Published Riyadh dashboard with satellite imagery and urban growth indicators](assets/dashboard.webp)
+
+**Riyadh · A Decade of Transformation · 2016–2026**
 
 [Interactive experience](https://aalaklabi.com/riyadh/) · [English case study](https://aalaklabi.com/en/work/riyadh/) · [Methods and sources](https://aalaklabi.com/riyadh/methodology/)
 
-![Published Riyadh interactive dashboard](assets/dashboard.webp)
+**Data preview · Building footprint in the fixed Riyadh study area**
+
+| Year | Footprint (km²) | GHSL value type |
+| --- | ---: | --- |
+| 2015 | 304.55 | Estimate |
+| 2020 | 419.54 | Estimate |
+| 2025 | 434.50 | Projection |
+
+[Source CSV](data/ghsl-built-surface.csv). The study also tracks population, transport, property, payments, and projects. Follow the dataset inventory for coverage and reuse terms.
 
 ## Download the data
 
